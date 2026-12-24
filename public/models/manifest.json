@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "spinal-cord.glb",
-    "bytes": 5104752,
-    "sha256": "db0110e555731e91c488ef3c72cbd1a4b575d4132c4a4cf4cf4f0800f3190020"
+    "bytes": 1124556,
+    "sha256": "0cf0d24c01e2b326aba1474ab204f851f1d968935150c2f89b6c99c4f5ee8f70"
   },
   "structures": [
     {
